@@ -1,0 +1,8 @@
+Declaration
+ 
+Student name: Eoghan Sullivan
+Student number: 23338123
+
+This is soley my own work, apart from notes form this module
+
+I run this by "py Assignment2.py"
